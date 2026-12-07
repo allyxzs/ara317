@@ -1,0 +1,6 @@
+# Garante que o GitHub detecte a linguagem do projeto.
+# Arquivos C e headers contam como C, mesmo em subpastas.
+*.c linguist-language=C
+*.c linguist-detectable=true
+*.h linguist-language=C
+*.h linguist-detectable=true
